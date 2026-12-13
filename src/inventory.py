@@ -13,3 +13,6 @@ class Inventory:
 
     def total(self):
         return sum(self.items.values())
+
+    def search(self, prefix):
+        return [n for n in self.items if n.startswith(prefix)]
