@@ -10,3 +10,6 @@ class Inventory:
         if quantity > current:
             raise ValueError("not enough stock")
         self.items[name] = current - quantity
+
+    def total(self):
+        return sum(self.items.values())
